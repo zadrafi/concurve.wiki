@@ -1,4 +1,4 @@
-Plotting Functions With The Concurve Package <img src="man/figures/hexlogo.png" align="right" width="120" />
+Plotting Functions With The Concurve Package
 ================
 
 [![Build Status](https://travis-ci.org/Zadchow/concurve.svg?branch=master)](https://travis-ci.org/Zadchow/concurve)
