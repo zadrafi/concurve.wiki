@@ -1,10 +1,6 @@
-See the following articles on the package's main website: 
+See the following articles on the package's main website: [https://data.lesslikely.com/concurve](https://data.lesslikely.com/concurve)
 
-
-All vignettes
-
-[Comparison to Bayesian Posterior Distributions](https://data.lesslikely.com/concurve/articles/bayes.html)
-
+**[Comparison to Bayesian Posterior Distributions](https://data.lesslikely.com/concurve/articles/bayes.html)**
 
 This vignette discusses how consonance distributions and Bayesian posterior distributions differ in interpretation but how they can also often converge. This is shown with several examples of how to calculate both distributions in a range of scenarios.
 
